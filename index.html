@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – LedgerShield</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --border: #334155;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 2.5rem;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: #ffffff;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.2rem;
+      margin-top: 1.75rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.85rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #06281e;
+      border-color: var(--accent);
+    }
+    code {
+      background: #0f172a;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+      color: #38bdf8;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .hidden {
+      display: none;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <div>
+        <h1>LedgerShield</h1>
+        <div class="meta">Package: <code>com.aistudio.ledgershield.xpzq</code> &bull; Developer: Aether Labs</div>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-sk" onclick="setLang('sk')">Slovenčina</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <div id="content-en">
+      <span class="badge">Zero Internet Permissions &bull; 100% Local-First</span>
+      <p class="meta"><strong>Effective Date:</strong> December 9, 2026</p>
+
+      <p>
+        This Privacy Policy explains how <strong>Aether Labs</strong> ("we", "our", or "Developer") handles information in the
+        <strong>LedgerShield</strong> mobile application (<code>com.aistudio.ledgershield.xpzq</code>).
+      </p>
+
+      <h2>1. Zero Data Collection &amp; No Internet Access</h2>
+      <p>
+        LedgerShield is engineered as an offline-first personal finance tracker. The application does <strong>not</strong> declare
+        <code>android.permission.INTERNET</code> in its Android Manifest. Because the operating system blocks all network sockets for the app,
+        it is technically impossible for LedgerShield to transmit your financial records, notifications, or receipt images to our servers or any third party.
+      </p>
+
+      <h2>2. Device Permissions &amp; On-Device Processing</h2>
+      <p>All data parsing and storage occur strictly locally on your device:</p>
+      <ul>
+        <li>
+          <strong>Notification Listener Access (Optional):</strong> If enabled by you, LedgerShield uses Android's
+          <code>NotificationListenerService</code> solely to read incoming banking and payment push alerts in real time using a local regular-expression (regex) engine. Only structured transaction details (such as amount, merchant, and timestamp) are saved to your local database on the device.
+        </li>
+        <li>
+          <strong>Camera &amp; Local Storage / Photo Picker (Optional):</strong> Used exclusively to capture or select paper receipts. Optical Character Recognition (OCR) is powered by on-device <strong>Google ML Kit</strong> models running 100% locally without cloud API calls.
+        </li>
+      </ul>
+
+      <h2>3. Data Sharing &amp; Third-Party Analytics</h2>
+      <p>
+        We do <strong>not</strong> collect, sell, rent, or share any personal or financial data. LedgerShield contains no third-party advertising SDKs, trackers, or cloud analytics.
+      </p>
+      <p class="meta">
+        Note: App distribution and updates are handled by Google Play, which is governed by Google's own Privacy Policy.
+      </p>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        Your ledger database and receipt attachments reside solely in your device's local storage. You maintain full control over your data and can permanently delete it at any time by clearing the app's storage in Android Settings or uninstalling LedgerShield.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        LedgerShield is not directed at children under the age of 13 (or 16 in the EEA) and does not knowingly process data from children.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy to reflect app improvements or regulatory requirements. Any updates will be published on this page with a revised effective date.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        If you have questions regarding privacy or security in LedgerShield, contact us at:
+        <a href="mailto:[your-email@domain.com]">[your-email@domain.com]</a>.
+      </p>
+    </div>
+
+    <!-- SLOVAK VERSION -->
+    <div id="content-sk" class="hidden">
+      <span class="badge">Bez prístupu na internet &bull; 100 % lokálne spracovanie</span>
+      <p class="meta"><strong>Dátum účinnosti:</strong> 9. december 2026</p>
+
+      <p>
+        Tieto pravidlá ochrany súkromia vysvetľujú, ako <strong>Aether Labs</strong> (ďalej len „Vývojár“) nakladá s údajmi v mobilnej aplikácii
+        <strong>LedgerShield</strong> (<code>com.aistudio.ledgershield.xpzq</code>).
+      </p>
+
+      <h2>1. Žiadny zber dát a žiadne povolenie na internet</h2>
+      <p>
+        LedgerShield je navrhnutý ako čisto lokálny (offline-first) správca osobných financií. Aplikácia v súbore Android Manifest
+        <strong>nedeklaruje povolenie</strong> <code>android.permission.INTERNET</code>. Operačný systém Android preto aplikácii fyzicky blokuje akúkoľvek sieťovú komunikáciu – vaše finančné záznamy, notifikácie ani snímky pokladničných dokladov nemôžu opustiť vaše zariadenie.
+      </p>
+
+      <h2>2. Oprávnenia zariadenia a spracovanie priamo v telefóne</h2>
+      <p>Všetko spracovanie aj ukladanie dát prebieha výhradne lokálne vo vašom zariadení:</p>
+      <ul>
+        <li>
+          <strong>Prístup k upozorneniam (Voliteľné):</strong> Ak toto oprávnenie povolíte, LedgerShield využíva systémovú službu
+          <code>NotificationListenerService</code> výlučne na lokálne rozpoznávanie prichádzajúcich bankových push notifikácií pomocou regulárnych výrazov (regex). Do lokálnej databázy v telefóne sa ukladajú iba štruktúrované údaje o transakcii (suma, obchodník, čas).
+        </li>
+        <li>
+          <strong>Fotoaparát a úložisko / výber fotografií (Voliteľné):</strong> Slúžia výhradne na odfotenie alebo výber papierových účteniek. Rozpoznávanie textu (OCR) zabezpečuje lokálny model <strong>Google ML Kit</strong> priamo v zariadení bez odosielania snímok na externé servery.
+        </li>
+      </ul>
+
+      <h2>3. Zdieľanie údajov s tretími stranami</h2>
+      <p>
+        Vývojár <strong>nezhromažďuje, nepredáva ani nezdieľa</strong> žiadne osobné ani finančné údaje používateľov. Aplikácia neobsahuje žiadne reklamné siete, sledovacie nástroje ani cloudovú analytiku.
+      </p>
+      <p class="meta">
+        Poznámka: Distribúcia a aktualizácie aplikácie prebiehajú cez obchod Google Play, ktorý sa riadi vlastnými Zásadami ochrany osobných údajov spoločnosti Google.
+      </p>
+
+      <h2>4. Uchovávanie a vymazanie údajov</h2>
+      <p>
+        Databáza transakcií aj priložené účtenky sú uložené iba v lokálnom úložisku vášho zariadenia. Svoje údaje môžete kedykoľvek trvalo vymazať vymazaním úložiska aplikácie v nastaveniach systému Android alebo odinštalovaním aplikácie LedgerShield.
+      </p>
+
+      <h2>5. Ochrana súkromia detí</h2>
+      <p>
+        Aplikácia LedgerShield nie je určená pre deti mladšie ako 13 rokov (resp. 16 rokov v EHP) a vedome nespracúva žiadne údaje detí.
+      </p>
+
+      <h2>6. Zmeny týchto pravidiel</h2>
+      <p>
+        Tieto pravidlá môžeme príležitostne aktualizovať pri pridaní nových funkcií alebo zmene legislatívy. Aktuálna verzia bude vždy zverejnená na tejto adrese s aktualizovaným dátumom účinnosti.
+      </p>
+
+      <h2>7. Kontakt</h2>
+      <p>
+        V prípade otázok týkajúcich sa ochrany súkromia v aplikácii LedgerShield nás kontaktujte na adrese:
+        <a href="mailto:[mario.bordac@gmail.com]">[mario.bordac@gmail.com]</a>.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-sk').classList.toggle('hidden', lang !== 'sk');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-sk').classList.toggle('active', lang === 'sk');
+    }
+  </script>
+</body>
+</html>
