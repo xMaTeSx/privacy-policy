@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LedgerShield — 100% Offline Android Expense Tracker (Zero Internet Permission)</title>
+  <meta name="description" content="Track personal expenses and budgets 100% offline on Android. Zero internet permission, encrypted local vault, on-device receipt OCR, and European QR payment scanning (SEPA, Swiss QR Bill, PAY by square, QR Platba).">
+  <style>
+    :root { --bg: #07120e; --card: #0e2019; --border: #1b3a2d; --text: #ecfdf5; --muted: #9ca3af; --accent: #10b981; --accent2: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px 72px; }
+    .badge { display: inline-block; background: rgba(16,185,129,0.14); color: var(--accent2); border: 1px solid rgba(52,211,153,0.35); padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.15; margin: 18px 0 14px; letter-spacing: -0.02em; }
+    .lead { font-size: 1.15rem; color: #d1fae5; max-width: 680px; margin: 0 0 28px; opacity: 0.9; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 44px; }
+    .btn { display: inline-block; background: var(--accent); color: #052e16; font-weight: 700; text-decoration: none; padding: 14px 26px; border-radius: 12px; font-size: 1rem; }
+    .btn:hover { background: var(--accent2); }
+    .btn-ghost { color: var(--accent2); text-decoration: none; font-weight: 600; padding: 12px 16px; border: 1px solid var(--border); border-radius: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 32px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.1rem; color: var(--accent2); }
+    .card p { margin: 0; color: #d1d5db; font-size: 0.96rem; }
+    .proof { background: linear-gradient(135deg, #0c291f, #091a14); border: 1px solid #1f513d; border-radius: 16px; padding: 24px; margin-top: 28px; }
+    .proof ul { margin: 12px 0 0; padding-left: 20px; color: #d1fae5; }
+    .proof li { margin-bottom: 6px; }
+    footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
+    footer a { color: var(--accent2); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Zero Internet Permission • 100% On-Device • Android</span>
+    <h1>The Expense Tracker That Literally Cannot Spy on You.</h1>
+    <p class="lead">LedgerShield is a 100% offline personal expense tracker and budget manager for Android. No cloud account, no bank logins, no ads, and zero internet permissions—your financial life stays strictly on your phone.</p>
+
+    <div class="cta-row">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.aistudio.ledgershield.xpzq" rel="noopener noreferrer">Download Free on Google Play</a>
+      <a class="btn-ghost" href="https://xmatesx.github.io/privacy-policy/index.html">Read Privacy Policy</a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Zero Internet Permission</h3>
+        <p>LedgerShield does not request network access in Android. Your transactions, receipts, and balances physically cannot be uploaded to any remote server.</p>
+      </div>
+      <div class="card">
+        <h3>European &amp; Global Payment QR</h3>
+        <p>Scan and log Slovak PAY by square, Czech QR Platba (with VS, KS, SS), EPC SEPA Credit Transfer, Swiss QR Bill, UPI, and EMVCo codes in seconds.</p>
+      </div>
+      <div class="card">
+        <h3>On-Device Receipt OCR</h3>
+        <p>Capture paper receipts with your camera and extract merchant, amount, and date locally on-device—even in Airplane Mode.</p>
+      </div>
+      <div class="card">
+        <h3>Encrypted Local Vault</h3>
+        <p>Protected on-device SQLite storage with fingerprint, face unlock, or device PIN so your ledger stays private even if someone borrows your phone.</p>
+      </div>
+      <div class="card">
+        <h3>167 Currencies &amp; Visual Budgets</h3>
+        <p>Track EUR, CZK, USD, CHF, PLN, HUF, GBP, ARS and more with European comma decimal formatting, category limits, and clear spending charts.</p>
+      </div>
+      <div class="card">
+        <h3>100% Data Ownership</h3>
+        <p>Export your full history anytime to CSV or JSON (plain or encrypted) and keep local backups—zero vendor lock-in.</p>
+      </div>
+    </div>
+
+    <div class="proof">
+      <h2 style="margin:0 0 8px;font-size:1.3rem;">Privacy by Architecture, Not Just a Promise</h2>
+      <p style="margin:0;color:#d1d5db;">Unlike cloud budgeting apps that monetize your spending habits, LedgerShield requests only minimal local hardware permissions:</p>
+      <ul>
+        <li><strong>Internet:</strong> Not requested.</li>
+        <li><strong>Camera:</strong> Only used when you tap to scan a payment QR code or paper receipt.</li>
+        <li><strong>Ads &amp; Trackers:</strong> None. Zero analytics SDKs.</li>
+      </ul>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 LedgerShield (<code>com.aistudio.ledgershield.xpzq</code>)</span>
+      <span>
+        <a href="https://xmatesx.github.io/privacy-policy/index.html">Privacy Policy</a> &middot;
+        <a href="mailto:mario.bordac@gmail.com">Support: mario.bordac@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
