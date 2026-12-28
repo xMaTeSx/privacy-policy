@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PatternEcho — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1f2937; background: #f7f4ee; max-width: 780px; margin: 0 auto; padding: 32px 20px; }
+    h1, h2 { color: #283858; }
+    .card { background: #fbf9f5; border: 1px solid #e2ddd3; border-radius: 14px; padding: 24px 28px; margin-bottom: 20px; }
+    .badge { display: inline-block; background: #e6efe9; color: #2d4c3e; font-weight: 600; font-size: 0.85rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+    ul { padding-left: 20px; }
+    a { color: #283858; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">100% On-Device Processing · Zero Cloud Accounts</span>
+    <h1>Privacy Policy for PatternEcho</h1>
+    <p><strong>Effective Date:</strong> December 28, 2026<br>
+    <strong>Developer:</strong> xMaTeSx (Mario Bordac)<br>
+    <strong>App Package:</strong> <code>com.aistudio.patternecho.vkwmrz</code><br>
+    <strong>Contact:</strong> <a href="mailto:mario.bordac@gmail.com">mario.bordac@gmail.com</a></p>
+    <p>PatternEcho is a private, on-device life-pattern and daily rhythm mirror for Android. We do not operate cloud servers, do not require an account, do not display ads, and do not collect, sell, or transmit your personal reflections, sensor summaries, or diary entries to any third party.</p>
+  </div>
+
+  <div class="card">
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>All daily snapshots, pattern echoes, custom themes, and personal anchor notes are stored locally on your Android device in a local Room SQLite database and DataStore preferences. PatternEcho never uploads your personal data to external servers.</p>
+    <p>When you attach a photo to an Echo Anchor, PatternEcho uses the Android system Photo Picker (zero storage permission required) and stores only a local reference URI on your device.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Optional, Opt-In On-Device Signals &amp; Permissions</h2>
+    <p>Every signal below is <strong>disabled by default</strong> and strictly opt-in from the Signals screen. You can disable any signal at any time:</p>
+    <ul>
+      <li><strong>Movement Cadence (Accelerometer):</strong> Reads brief on-device motion samples locally to compute a calm activity score. No raw sensor logs are uploaded.</li>
+      <li><strong>Ambient Sound Texture (<code>RECORD_AUDIO</code>):</strong> Samples brief ambient audio levels in RAM strictly to compute a numeric loudness/calmness score, and immediately zeros out the audio buffer in memory. <strong>No audio or speech is ever recorded, saved, transcribed, or sent off-device.</strong></li>
+      <li><strong>Coarse Place Clusters (<code>ACCESS_COARSE_LOCATION</code>):</strong> Quantizes coarse location to an approximate ~2.2 km grid and hashes it locally into an anonymous label (e.g., <em>Cluster #1–#12</em>). Exact GPS coordinates and street addresses are never stored or transmitted.</li>
+      <li><strong>Calendar Tempo (<code>READ_CALENDAR</code>):</strong> Computes only the total hours scheduled on your local calendar for today to reflect daily workload tempo. Event titles, attendees, and descriptions are never stored or shared.</li>
+      <li><strong>App Focus Rhythm (<code>PACKAGE_USAGE_STATS</code>):</strong> Optionally calculates high-level daily screen/focus rhythm metrics locally on your device. No per-app browsing content or usage logs leave your device.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Encrypted Backups &amp; Optional Sharing</h2>
+    <p>You can export your local vault as a passphrase-protected <strong>AES-256-GCM</strong> encrypted file (<code>.pecho</code>) or a redacted therapist/coach share file (<code>.pecho-share</code>, which can omit private diary notes and photo links). Backup files are saved only where you explicitly choose via the Android system file picker.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Google Play Billing (In-App Purchases &amp; Subscriptions)</h2>
+    <p>PatternEcho offers optional Premium subscriptions (<code>patternecho_premium_monthly</code>, <code>patternecho_premium_yearly</code>) and a one-time Lifetime unlock (<code>patternecho_lifetime_unlock</code>) processed exclusively through <strong>Google Play Billing</strong>. Google Play handles payment processing, tax, and billing records under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. We never receive or store your credit card or payment details.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Wellness Disclaimer &amp; Children's Privacy</h2>
+    <p>PatternEcho is a personal reflection and self-awareness tool. It is <strong>not</strong> a medical device and does not diagnose, treat, cure, or prevent any medical or mental health condition.</p>
+    <p>PatternEcho is intended for general adult users (18+) and does not knowingly collect personal information from children.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Deleting Your Data &amp; Contact</h2>
+    <p>You can erase all local app data anytime from the <strong>Vault</strong> screen inside PatternEcho or by uninstalling the app from your Android device. For privacy questions or support, email <a href="mailto:mario.bordac@gmail.com">mario.bordac@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
